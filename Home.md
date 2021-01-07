@@ -1,5 +1,7 @@
 # RMEBLOG Basit Blog Yazılımı
 demo: rme.epizy.com/rmeblog
+Kullanıcı adı: demo
+Şifre: 123
 
 
 ## Nedir?

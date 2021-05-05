@@ -16,7 +16,7 @@ Başlangıç seviyesi blog yazılımıdır.
 * Üyeliğinizi bulduktan sonra uye_onay değerini 1 yapınız. Özelliklere erişebilmeniz için bu gereklidir.
 * uye_onay değeri, yönetim paneline erişim ve yazı gönderme özelliklerini kullanmanızı sağlar.
 
-**Kararlı sürüm değildir. Kodların okunması ve düzeltmeler yapılması gerekebilir.**
+**Kararlı sürüm değildir. Kodların okunması ve kodlarda düzeltmeler yapılması gerekebilir.**
 
 ## Ekran Görüntüleri
 

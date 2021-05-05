@@ -8,14 +8,15 @@ Kullanıcı adı: demo
 Başlangıç seviyesi blog yazılımıdır.
 
 ## Kurulum
-blogproje.sql dosyasını phpmyadmin'den sorgulatınız.
-login/ayar.php dosyasından veritabanı bilgilerinizi ayarlayınız.
-Dosyaları sunucunuza yükleyiniz.
-siteniz/install.php adresinden site adı ve logo belirleyiniz.
-Kayıt oluşturduktan sonra veritabanınızdan uyeler tablosuna gidiniz.
-Üyeliğinizi bulduktan sonra uye_onay değerini 1 yapınız. Özelliklere erişebilmeniz için bu gereklidir.
-uye_onay değeri, yönetim paneline erişim ve yazı gönderme özelliklerini kullanmanızı sağlar.
+* blogproje.sql dosyasını phpmyadmin'den sorgulatınız. 
+* login/ayar.php dosyasından veritabanı bilgilerinizi ayarlayınız.
+* Dosyaları sunucunuza yükleyiniz.
+* siteniz/install.php adresinden site adı ve logo belirleyiniz.
+* Kayıt oluşturduktan sonra veritabanınızdan uyeler tablosuna gidiniz.
+* Üyeliğinizi bulduktan sonra uye_onay değerini 1 yapınız. Özelliklere erişebilmeniz için bu gereklidir.
+* uye_onay değeri, yönetim paneline erişim ve yazı gönderme özelliklerini kullanmanızı sağlar.
 
+**Kararlı sürüm değildir. Kodların okunması ve düzeltmeler yapılması gerekebilir.**
 
 ## Ekran Görüntüleri
 
